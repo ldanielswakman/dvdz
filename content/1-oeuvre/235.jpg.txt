@@ -1,0 +1,25 @@
+Title: Border
+
+----
+
+Visible: true
+
+----
+
+Technique: Olieverf
+
+----
+
+Technique-old: 
+
+----
+
+Size-width: 100
+
+----
+
+Size-height: 80
+
+----
+
+Year: 2019
