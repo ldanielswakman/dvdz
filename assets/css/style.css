@@ -90,7 +90,9 @@ ul#menu a {
     margin: 0px 15px;
 }
 
-ul#menu > li:nth-child(4) {
+/* first submenu row (filters / info submenu) goes on its own line,
+   regardless of how many main menu items there are */
+ul#menu > li:not(.submenu) + li.submenu {
     margin-top: 5px;
     display: block;
 }
