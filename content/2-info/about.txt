@@ -6,6 +6,11 @@ Info:
 
 <h2>Curriculum Vitae</h2>
 <p style="margin-right: 80px;">
+	<b>2023 - 2026</b><br />
+	Auteur<br>
+	(link: https://www.waanders.nl/en/tussen-penseel-en-prehistorie-het-ongewone-leven-v.html popup:yes text:Tussen penseel en prehistorie – Het ongewone leven van Marie Hubrecht (1865-1950))
+</p>
+<p style="margin-right: 80px;">
 	<b>2016 - 2018</b><br />
 	Schoolleider<br>
 	Joke Smit College
