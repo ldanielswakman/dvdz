@@ -42,6 +42,17 @@
 		<!-- /#wrapper -->
 		
 		
+		<div class="wrapper" id="boek">
+
+			<div id="container">
+				<?= $pages->find('boek')->info()->kirbytext() ?>
+			</div>
+			<!-- /#container -->
+
+		</div>
+		<!-- /#wrapper -->
+
+
 		<div class="wrapper" id="contact">
 			
 			<div id="container">
