@@ -157,7 +157,9 @@ $(document).ready(function() {
         $(this).addClass('active');                     //place 'active' class on clicked item
         
         location.hash = target;
-        $('body').animate({scrollLeft: $(target).offset().left}, 100);
+        if ($(target).length) {                         // guard: a menu item without a matching .wrapper used to throw here
+            $('body').animate({scrollLeft: $(target).offset().left}, 100);
+        }
         $(target).fadeIn(300);
         $('.wrapper').not(target).fadeOut(100);         //show target wrapper and hide others
         
@@ -182,7 +184,9 @@ $(document).ready(function() {
         $(this).addClass('active');                     //place 'active' class on clicked item
         
         location.hash = target;
-        $('body').animate({scrollLeft: $(target).offset().left}, 300);
+        if ($(target).length) {
+            $('body').animate({scrollLeft: $(target).offset().left}, 300);
+        }
         $(target).fadeIn(300);
         $('.wrapper').not(target).fadeOut(100);         //show target wrapper and hide others
     });
@@ -248,7 +252,7 @@ $(document).ready(function() {
         $('#container').find('*').remove();
         phppost(['1','10'],$filter,$value);
         $(this).parent().find('a.main').empty().text($(this).parent().find('a.main').attr('data-type')).removeClass('active');
-	$('a.refresh').html('<img src="images/refresh.png" alt="" />');
+	$('a.refresh').html('<img src="assets/images/refresh.png" alt="" />');
         $(this).hide();
 	$('body').animate({scrollLeft: 0}, 100);
     });
